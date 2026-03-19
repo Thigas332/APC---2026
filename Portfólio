@@ -1,0 +1,15 @@
+APC-2026-1/
+├── README.md                  
+├── semana01/
+│   ├──     
+│   └── fluxograma.png
+├── semana03/
+│   └── simulador_cpu.md
+├── ...
+├── semana09/
+│   └── calculadora.py     
+├── projeto_final/
+│   ├── README.md
+│   ├── proposta_pedagogica.md
+│   └── src/
+└── index.html                 
